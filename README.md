@@ -1,3 +1,4 @@
+
 # ARTI402 – Deep Learning Labs
 
 This repository contains my completed lab assignments for the ARTI402 Deep Learning course.
@@ -41,7 +42,7 @@ This lab covers:
 
 The raw-pixel model achieved 100% training accuracy and 33.3% test accuracy. The CNN pipeline with global max pooling achieved 100% accuracy on both sets using 15 trained dense-layer parameters.
 
-**Notebook:** [ARTI402_Lab3_2240005619.ipynb](ARTI402_Lab3_2240005619.ipynb)
+**Notebook:** [arti402_Lab3_2240005619.ipynb](arti402_Lab3_2240005619.ipynb)
 
 ## Lab 4 – Recurrent Networks: RNN, LSTM, and GRU
 
@@ -55,9 +56,26 @@ This lab covers:
 
 At 40 time steps, the RNN achieved 27.5% test accuracy and the LSTM achieved 94.2%. The LSTM’s accuracy dropped to 79.2% at 80 steps.
 
-**Notebook:** [ARTI402_Lab4_2240005619.ipynb](ARTI402_Lab4_2240005619.ipynb)
+**Notebook:** [arti402_Lab4_2240005619.ipynb](arti402_Lab4_2240005619.ipynb)
 
 To rerun Lab 4, place the lab’s `arti402_figures.py` file in the same folder as the notebook.
+
+## Lab 5 – Backpropagation and Optimization Algorithms
+
+This lab covers:
+
+- Implementing backpropagation and verifying gradients against numerical derivatives
+- Comparing the computational speed of backpropagation and numerical gradients
+- Implementing SGD, SGD with momentum, RMSProp, and Adam from scratch using NumPy
+- Applying learning rate decay and mini-batch training
+- Visualizing optimizer behavior on a narrow loss surface
+- Comparing optimizer performance on a spiral classification dataset
+- Investigating the effect of different learning rates on Adam
+- Examining generalization and overfitting through training and test accuracy
+
+Backpropagation was approximately 199 times faster than numerical gradient computation. After 10,000 epochs, Adam achieved the highest training accuracy of 96.7% and test accuracy of 82.0%. The learning rate experiment also showed that Adam still requires appropriate tuning, with a learning rate of 0.05 achieving 95.7% training accuracy after 2,000 epochs.
+
+**Notebook:** [arti402_Lab5_2240005619.ipynb](arti402_Lab5_2240005619.ipynb)
 
 ## Tools Used
 
