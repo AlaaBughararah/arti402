@@ -77,6 +77,26 @@ Backpropagation was approximately 199 times faster than numerical gradient compu
 
 **Notebook:** [arti402_Lab5_2240005619.ipynb](arti402_Lab5_2240005619.ipynb)
 
+## Lab 6 – Regularization: Closing the Gap
+
+This lab covers:
+
+- Identifying overfitting through training and validation loss and accuracy curves
+- Implementing L1 and L2 regularization and their gradients from scratch using NumPy
+- Comparing the effects of L1 and L2 regularization on weight distributions
+- Implementing inverted dropout for forward and backward propagation
+- Investigating the effect of weight initialization on activation magnitudes in deep networks
+- Implementing the forward pass of batch normalization
+- Comparing baseline, L2, dropout, and combined regularization models
+- Visualizing decision boundaries and evaluating model generalization
+
+The baseline model achieved 98.3% training accuracy and 70.7% validation accuracy, with a generalization gap of 27.7 percentage points. L2 regularization achieved the best validation accuracy of 74.3%, reduced validation loss from 1.867 to 0.955, and narrowed the generalization gap to 22.3 percentage points. L1 regularization pushed approximately 60% of the weights toward zero, while L2 reduced the largest absolute weight from 19.0 to 1.8.
+
+**Notebook:** [arti402_Lab6_2240005619.ipynb](arti402_Lab6_2240005619.ipynb)
+
+To rerun Lab 6, place the lab’s `arti402_figures.py` file in the same folder as the notebook.
+
+
 ## Tools Used
 
 - Python
