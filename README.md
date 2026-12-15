@@ -117,6 +117,26 @@ The baseline achieved 98.3% training accuracy and 73.0% validation accuracy. L2 
 
 To rerun Lab 7, place the lab's `arti402_figures.py` file in the same folder as the notebook.
 
+## Lab 10 – Attention and Self-Attention
+
+This lab covers:
+
+- Implementing scaled dot-product attention from scratch using NumPy
+- Understanding the Query, Key, and Value (Q, K, V) mechanism
+- Exploring attention as a differentiable lookup operation
+- Investigating the importance of scaling in preventing softmax saturation
+- Comparing attention-based retrieval with a fixed-size bottleneck
+- Implementing self-attention and visualizing attention weights using heatmaps
+- Understanding the need for positional encoding and the concept of multi-head attention
+- Implementing causal masking to prevent attention to future positions
+- Comparing masked and unmasked self-attention weights
+
+At a sequence length of 64, attention achieved 95.8% retrieval accuracy, compared to only 1.5% for the bottleneck approach. The causal masking experiment also demonstrated how attention can be restricted to current and previous positions, illustrating a fundamental mechanism used in GPT models.
+
+**Notebook:** [arti402_Lab10_2240005619.ipynb](arti402_Lab10_2240005619.ipynb)
+
+To rerun Lab 10, place the lab's `arti402_figures.py` file in the same folder as the notebook.
+
 ## Tools Used
 
 - Python
