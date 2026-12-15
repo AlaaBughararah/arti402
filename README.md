@@ -96,10 +96,32 @@ The baseline model achieved 98.3% training accuracy and 70.7% validation accurac
 
 To rerun Lab 6, place the lab’s `arti402_figures.py` file in the same folder as the notebook.
 
+## Lab 7 – Introduction to TensorFlow and Keras
+
+This lab covers:
+
+- Building neural networks using the Keras Sequential API
+- Compiling, training, and evaluating neural networks
+- Using Adam and sparse categorical cross-entropy
+- Applying L2 regularization and dropout
+- Implementing early stopping with Keras callbacks
+- Using tf.data pipelines for efficient training
+- Understanding the difference between epochs and gradient updates
+- Saving and reloading trained models
+- Reproducing Lab 6 experiments using TensorFlow and Keras
+- Visualizing decision boundaries and analyzing overfitting
+
+The baseline achieved 98.3% training accuracy and 73.0% validation accuracy. L2 regularization achieved the highest validation accuracy of 73.3%, while early stopping achieved the lowest validation loss of 0.954. All three regularization techniques reduced validation loss compared with the baseline. The saved and reloaded model also produced identical predictions on the checked samples.
+
+**Notebook:** [arti402_Lab7_2240005619.ipynb](arti402_Lab7_2240005619.ipynb)
+
+To rerun Lab 7, place the lab's `arti402_figures.py` file in the same folder as the notebook.
 
 ## Tools Used
 
 - Python
 - NumPy
 - Matplotlib
+- TensorFlow
+- Keras
 - Jupyter Notebook
