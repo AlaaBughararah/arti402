@@ -137,6 +137,24 @@ At a sequence length of 64, attention achieved 95.8% retrieval accuracy, compare
 
 To rerun Lab 10, place the lab's `arti402_figures.py` file in the same folder as the notebook.
 
+## Lab 11 – Generative Models: VAEs and GANs
+
+This lab covers:
+- Variational Autoencoders (VAEs)
+- The reparameterization trick
+- KL divergence and reconstruction loss
+- Gradient verification
+- Comparison between plain autoencoders and VAEs
+- Posterior collapse and beta regularization
+- Latent space interpolation
+- Generative Adversarial Networks (GANs)
+
+The results demonstrate that VAEs generate more realistic digits than plain autoencoders, achieving a judge confidence of 67.6% compared to 49.5%. The lab also demonstrates posterior collapse and successful adversarial training.
+
+**Notebook:** [arti402_Lab11_2240005619.ipynb](arti402_Lab11_2240005619.ipynb)
+
+**Note:** The `arti402_figures.py` file is required to rerun the notebook.
+
 ## Tools Used
 
 - Python
